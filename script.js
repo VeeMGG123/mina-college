@@ -6,7 +6,7 @@ const students = [
         department: "Computer Science",
         university: "BaniSuef University",
         year: "First Year",
-        image: "https://i.pravatar.cc/700?img=12",
+        image: "images/mina.jpg",,
         about: "I am Mina, a computer science student passionate about technology, programming and building creative digital experiences. I enjoy learning new things and turning ideas into real projects.",
         skills: ["HTML", "CSS", "JavaScript", "Problem Solving", "Teamwork"],
         hobbies: ["Football", "Reading", "Photography", "Gaming"],
