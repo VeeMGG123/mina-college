@@ -6,10 +6,10 @@ const students = [
         department: "Computer Science",
         university: "Cairo University",
         year: "Second Year",
-        image: "https://i.pravatar.cc/300?img=12",
-        about: "I am Ahmed, a computer science student who loves technology and programming.",
-        skills: ["HTML", "CSS", "JavaScript", "Problem Solving"],
-        hobbies: ["Reading", "Football", "Gaming"],
+        image: "https://i.pravatar.cc/700?img=12",
+        about: "I am Ahmed, a computer science student passionate about technology, programming and building creative digital experiences. I enjoy learning new things and turning ideas into real projects.",
+        skills: ["HTML", "CSS", "JavaScript", "Problem Solving", "Teamwork"],
+        hobbies: ["Football", "Reading", "Photography", "Gaming"],
         email: "ahmed@example.com",
         phone: "+201000000001",
         social: "https://www.linkedin.com/"
@@ -20,9 +20,9 @@ const students = [
         department: "Information Technology",
         university: "Ain Shams University",
         year: "First Year",
-        image: "https://i.pravatar.cc/300?img=47",
-        about: "I am Sara, passionate about web development and creative design.",
-        skills: ["HTML", "CSS", "UI Design", "Communication"],
+        image: "https://i.pravatar.cc/700?img=47",
+        about: "I am Sara, an ambitious student interested in web development and creative design. I believe that creativity and technology can work together to create amazing experiences.",
+        skills: ["HTML", "CSS", "UI Design", "Communication", "Creativity"],
         hobbies: ["Drawing", "Reading", "Photography"],
         email: "sara@example.com",
         phone: "+201000000002",
@@ -34,13 +34,13 @@ const students = [
         department: "Engineering",
         university: "Helwan University",
         year: "Third Year",
-        image: "https://i.pravatar.cc/300?img=13",
-        about: "I enjoy engineering, technology and discovering new ideas.",
+        image: "https://i.pravatar.cc/700?img=13",
+        about: "I am Omar, an engineering student who enjoys solving problems and exploring innovative technologies. I always look for opportunities to improve my knowledge.",
         skills: ["AutoCAD", "Mathematics", "Teamwork", "Design"],
         hobbies: ["Football", "Chess", "Traveling"],
         email: "omar@example.com",
         phone: "+201000000003",
-        social: "https://www.facebook.com/"
+        social: "https://www.linkedin.com/"
     },
     {
         name: "Mariam Samir",
@@ -48,8 +48,8 @@ const students = [
         department: "Business Administration",
         university: "Cairo University",
         year: "Second Year",
-        image: "https://i.pravatar.cc/300?img=44",
-        about: "I am interested in business, management and entrepreneurship.",
+        image: "https://i.pravatar.cc/700?img=44",
+        about: "I am Mariam, a business student interested in management, entrepreneurship and marketing. I enjoy working with people and developing new ideas.",
         skills: ["Leadership", "Marketing", "Planning", "Communication"],
         hobbies: ["Cooking", "Reading", "Music"],
         email: "mariam@example.com",
@@ -62,9 +62,9 @@ const students = [
         department: "Computer Science",
         university: "Mansoura University",
         year: "Fourth Year",
-        image: "https://i.pravatar.cc/300?img=14",
-        about: "I love programming and building useful applications.",
-        skills: ["Python", "Java", "HTML", "Databases"],
+        image: "https://i.pravatar.cc/700?img=14",
+        about: "I am Youssef, a technology enthusiast who loves programming and building useful applications. My goal is to become a professional software developer.",
+        skills: ["Python", "Java", "HTML", "Databases", "Git"],
         hobbies: ["Gaming", "Swimming", "Reading"],
         email: "youssef@example.com",
         phone: "+201000000005",
@@ -76,8 +76,8 @@ const students = [
         department: "Media",
         university: "Ain Shams University",
         year: "First Year",
-        image: "https://i.pravatar.cc/300?img=45",
-        about: "I enjoy photography, storytelling and creative media.",
+        image: "https://i.pravatar.cc/700?img=45",
+        about: "I am Nour, a creative student who enjoys photography, storytelling and digital media. I love expressing ideas through visual content.",
         skills: ["Photography", "Editing", "Writing", "Creativity"],
         hobbies: ["Drawing", "Music", "Traveling"],
         email: "nour@example.com",
@@ -90,8 +90,8 @@ const students = [
         department: "Information Systems",
         university: "Helwan University",
         year: "Third Year",
-        image: "https://i.pravatar.cc/300?img=15",
-        about: "I am interested in data, systems and modern technology.",
+        image: "https://i.pravatar.cc/700?img=15",
+        about: "I am Khaled, interested in data, information systems and modern technology. I enjoy analyzing problems and finding smart solutions.",
         skills: ["SQL", "Python", "Excel", "Problem Solving"],
         hobbies: ["Chess", "Football", "Traveling"],
         email: "khaled@example.com",
@@ -104,8 +104,8 @@ const students = [
         department: "Graphic Design",
         university: "Cairo University",
         year: "Second Year",
-        image: "https://i.pravatar.cc/300?img=48",
-        about: "I love creating visual designs and expressing ideas through art.",
+        image: "https://i.pravatar.cc/700?img=48",
+        about: "I am Farah, passionate about graphic design and visual communication. I enjoy creating beautiful designs and expressing ideas through art.",
         skills: ["Photoshop", "Illustrator", "Creativity", "Design"],
         hobbies: ["Painting", "Photography", "Reading"],
         email: "farah@example.com",
@@ -118,8 +118,8 @@ const students = [
         department: "Engineering",
         university: "Alexandria University",
         year: "Fourth Year",
-        image: "https://i.pravatar.cc/300?img=16",
-        about: "I am an engineering student who enjoys solving technical problems.",
+        image: "https://i.pravatar.cc/700?img=16",
+        about: "I am Mostafa, an engineering student who enjoys technical challenges, research and teamwork. I always aim to develop my practical skills.",
         skills: ["Mathematics", "AutoCAD", "Teamwork", "Research"],
         hobbies: ["Swimming", "Football", "Gaming"],
         email: "mostafa@example.com",
@@ -132,8 +132,8 @@ const students = [
         department: "Computer Science",
         university: "Alexandria University",
         year: "First Year",
-        image: "https://i.pravatar.cc/300?img=49",
-        about: "I am excited to learn programming and develop my technical skills.",
+        image: "https://i.pravatar.cc/700?img=49",
+        about: "I am Laila, excited about learning programming and exploring the world of technology. I enjoy creative challenges and developing new skills.",
         skills: ["HTML", "CSS", "JavaScript", "Communication"],
         hobbies: ["Reading", "Drawing", "Music"],
         email: "laila@example.com",
@@ -142,95 +142,196 @@ const students = [
     }
 ];
 
+// ELEMENTS
 const studentsGrid = document.getElementById("studentsGrid");
-const modal = document.getElementById("profileModal");
-const closeModal = document.getElementById("closeModal");
+const searchInput = document.getElementById("searchInput");
+const emptyState = document.getElementById("emptyState");
 
-// Display student cards
-students.forEach((student, index) => {
-    const card = document.createElement("div");
-    card.className = "student-card";
+const overlay = document.getElementById("profileOverlay");
+const closeButton = document.getElementById("closeProfile");
 
-    const image = document.createElement("img");
+const previousButton = document.getElementById("previousStudent");
+const nextButton = document.getElementById("nextStudent");
+
+let currentStudent = 0;
+
+// CREATE STUDENT CARDS
+function renderStudents(list = students) {
+    studentsGrid.replaceChildren();
+
+    list.forEach((student, index) => {
+        const realIndex = students.indexOf(student);
+
+        const card = document.createElement("article");
+        card.className = "student-card";
+        card.style.animationDelay = `${index * 0.07}s`;
+        card.tabIndex = 0;
+        card.setAttribute("role", "button");
+        card.setAttribute("aria-label", `View ${student.name}'s profile`);
+
+        const image = document.createElement("img");
+        image.className = "student-image";
+        image.src = student.image;
+        image.alt = student.name;
+        image.loading = "lazy";
+
+        const content = document.createElement("div");
+        content.className = "card-content";
+
+        const number = document.createElement("span");
+        number.className = "card-number";
+        number.textContent = `STUDENT / ${String(realIndex + 1).padStart(2, "0")}`;
+
+        const name = document.createElement("h3");
+        name.textContent = student.name;
+
+        const department = document.createElement("p");
+        department.textContent = student.department;
+
+        const footer = document.createElement("div");
+        footer.className = "card-footer";
+
+        const badge = document.createElement("span");
+        badge.className = "student-badge";
+        badge.textContent = student.year;
+
+        const arrow = document.createElement("span");
+        arrow.className = "card-arrow";
+        arrow.textContent = "↗";
+
+        footer.append(badge, arrow);
+        content.append(number, name, department, footer);
+        card.append(image, content);
+
+        card.addEventListener("click", () => openProfile(realIndex));
+
+        card.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openProfile(realIndex);
+            }
+        });
+
+        studentsGrid.appendChild(card);
+    });
+
+    emptyState.classList.toggle("show", list.length === 0);
+}
+
+// POPULATE LISTS
+function populateList(elementId, items) {
+    const container = document.getElementById(elementId);
+    container.replaceChildren();
+
+    items.forEach(item => {
+        const tag = document.createElement("span");
+        tag.textContent = item;
+        container.appendChild(tag);
+    });
+}
+
+// OPEN PROFILE
+function openProfile(index) {
+    currentStudent = index;
+    updateProfile();
+
+    overlay.classList.add("active");
+    document.body.classList.add("modal-open");
+
+    closeButton.focus();
+}
+
+// UPDATE PROFILE
+function updateProfile() {
+    const student = students[currentStudent];
+
+    document.getElementById("profileIndex").textContent =
+        `PROFILE ${String(currentStudent + 1).padStart(2, "0")} / ${students.length}`;
+
+    document.getElementById("portraitNumber").textContent =
+        String(currentStudent + 1).padStart(2, "0");
+
+    const image = document.getElementById("detailImage");
     image.src = student.image;
     image.alt = student.name;
-    image.loading = "lazy";
 
-    const name = document.createElement("h2");
-    name.textContent = student.name;
+    document.getElementById("detailName").textContent = student.name;
+    document.getElementById("detailDepartment").textContent = student.department;
 
-    const department = document.createElement("p");
-    department.textContent = student.department;
+    document.getElementById("detailAge").textContent = `${student.age} Years Old`;
+    document.getElementById("detailAcademicYear").textContent = student.year;
+    document.getElementById("detailUniversity").textContent = student.university;
 
-    card.append(image, name, department);
+    document.getElementById("detailAbout").textContent = student.about;
 
-    card.addEventListener("click", () => {
-        showProfile(index);
-    });
+    populateList("detailSkills", student.skills);
+    populateList("detailHobbies", student.hobbies);
 
-    studentsGrid.appendChild(card);
+    document.getElementById("detailEmail").textContent =
+        `✉  ${student.email}`;
+
+    document.getElementById("detailPhone").textContent =
+        `☎  ${student.phone}`;
+
+    const social = document.getElementById("detailSocial");
+    social.href = student.social;
+
+    previousButton.disabled = currentStudent === 0;
+    nextButton.disabled = currentStudent === students.length - 1;
+}
+
+// CLOSE PROFILE
+function closeProfile() {
+    overlay.classList.remove("active");
+    document.body.classList.remove("modal-open");
+}
+
+// NAVIGATION
+function showPrevious() {
+    if (currentStudent > 0) {
+        currentStudent--;
+        updateProfile();
+    }
+}
+
+function showNext() {
+    if (currentStudent < students.length - 1) {
+        currentStudent++;
+        updateProfile();
+    }
+}
+
+// SEARCH
+searchInput.addEventListener("input", () => {
+    const query = searchInput.value.trim().toLowerCase();
+
+    const filtered = students.filter(student =>
+        student.name.toLowerCase().includes(query) ||
+        student.department.toLowerCase().includes(query) ||
+        student.university.toLowerCase().includes(query)
+    );
+
+    renderStudents(filtered);
 });
 
-// Show student information
-function showProfile(index) {
-    const student = students[index];
+// EVENTS
+closeButton.addEventListener("click", closeProfile);
+previousButton.addEventListener("click", showPrevious);
+nextButton.addEventListener("click", showNext);
 
-    document.getElementById("profileImage").src = student.image;
-    document.getElementById("profileImage").alt = student.name;
-    document.getElementById("studentName").textContent = student.name;
-
-    document.getElementById("age").textContent = student.age;
-    document.getElementById("department").textContent = student.department;
-    document.getElementById("university").textContent = student.university;
-    document.getElementById("academicYear").textContent = student.year;
-
-    document.getElementById("about").textContent = student.about;
-
-    document.getElementById("email").textContent = student.email;
-    document.getElementById("phone").textContent = student.phone;
-
-    const skillsList = document.getElementById("skills");
-    const hobbiesList = document.getElementById("hobbies");
-
-    skillsList.replaceChildren();
-    hobbiesList.replaceChildren();
-
-    student.skills.forEach(skill => {
-        const li = document.createElement("li");
-        li.textContent = skill;
-        skillsList.appendChild(li);
-    });
-
-    student.hobbies.forEach(hobby => {
-        const li = document.createElement("li");
-        li.textContent = hobby;
-        hobbiesList.appendChild(li);
-    });
-
-    const socialLink = document.getElementById("socialLink");
-    socialLink.href = student.social;
-
-    modal.classList.add("active");
-    document.body.style.overflow = "hidden";
-}
-
-// Close modal
-function hideProfile() {
-    modal.classList.remove("active");
-    document.body.style.overflow = "";
-}
-
-closeModal.addEventListener("click", hideProfile);
-
-modal.addEventListener("click", (event) => {
-    if (event.target === modal) {
-        hideProfile();
+overlay.addEventListener("click", (event) => {
+    if (event.target === overlay) {
+        closeProfile();
     }
 });
 
-// Close using Escape key
 document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-        hideProfile();
-    }
+    if (!overlay.classList.contains("active")) return;
+
+    if (event.key === "Escape") closeProfile();
+    if (event.key === "ArrowLeft") showPrevious();
+    if (event.key === "ArrowRight") showNext();
 });
+
+// INITIALIZE
+renderStudents();
