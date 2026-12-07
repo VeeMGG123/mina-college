@@ -1,18 +1,18 @@
 
 const students = [
     {
-        name: "Ahmed Mohamed",
-        age: 20,
+        name: "Mina Melad",
+        age: 18,
         department: "Computer Science",
-        university: "Cairo University",
-        year: "Second Year",
+        university: "BaniSuef University",
+        year: "First Year",
         image: "https://i.pravatar.cc/700?img=12",
-        about: "I am Ahmed, a computer science student passionate about technology, programming and building creative digital experiences. I enjoy learning new things and turning ideas into real projects.",
+        about: "I am Mina, a computer science student passionate about technology, programming and building creative digital experiences. I enjoy learning new things and turning ideas into real projects.",
         skills: ["HTML", "CSS", "JavaScript", "Problem Solving", "Teamwork"],
         hobbies: ["Football", "Reading", "Photography", "Gaming"],
-        email: "ahmed@example.com",
-        phone: "+201000000001",
-        social: "https://www.linkedin.com/"
+        email: "mina1992008@gmail.com",
+        phone: "+201220792204",
+        social: "https://www.instagram.com/mina.melad?knvt=MXJzaG5wcmxubXFhNg=="
     },
     {
         name: "Sara Ali",
