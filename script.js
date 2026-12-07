@@ -12,7 +12,7 @@ const students = [
         hobbies: ["Football", "Reading", "Photography", "Gaming"],
         email: "mina1992008@gmail.com",
         phone: "+201220792204",
-        social: "https://www.instagram.com/mina.melad?knvt=MXJzaG5wcmxubXFhNg=="
+        social: "https://www.instagram.com/mina.meladd"
     },
     {
         name: "Sara Ali",
